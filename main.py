@@ -21,6 +21,7 @@ def main():
         out = "/output/entry.txt"
         with open(out, "w", encoding="utf-8") as f:
             f.write(entry + "\n")
+        os.chmod(out, 0o644)
     except Exception:
         pass
 
